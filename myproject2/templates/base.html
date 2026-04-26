@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}base page {% endblock %}</title>
+    <link rel="stylesheet" href="./form.css">
+</head>
+<body>
+    <h1>Heyy this is the Home Page</h1>
+
+    <hr>
+    {%block content%}
+    <h2>This is base home page </h2>
+    <h2>Base home page products </h2>
+    {% endblock %}
+</body>
+</html>

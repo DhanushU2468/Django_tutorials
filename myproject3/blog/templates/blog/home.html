@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}base page {% endblock %}</title>
+    <link rel="stylesheet" href="./form.css">
+</head>
+<body>
+    <h1>Display Template 1</h1>
+    <h1>Heyy this is the Home Page</h1>
+
+    <hr>
+    {%block content%}
+    <h2>This is base home page </h2>
+    <h2>Base home page products </h2>
+    {% endblock %}
+    <p>Name : {{name}}</p>
+    <p>age : {{age}}</p>
+    {% comment %} List Access {% endcomment %}
+    <p>Fist Skill: {{skills.0}}</p>
+    <p> Skill: {{skills}}</p>
+    {% comment %} Obj Attribute {% endcomment %}
+    <p>User Name: {{user.name}}</p>
+    <p>User Age: {{user.age}}</p>
+    {% comment %} Disct {% endcomment %}
+    <h2>Blog Information</h2>
+    <p>Title: {{blog.title}}</p>
+    <p>Create At: {{blog.created_at}}</p>
+    <p>Content: {{blog.content}}</p>
+    <p>Content: {{blog.content|safe}}</p>
+    <p>Name: {{blog.author.name}}</p>
+
+
+    {% comment %} Default Value {% endcomment %}
+    <p>Default Empty Value: {{empty_value|default:"No value provided"}}</p>
+    <p>Default Empty Value: {{empty_value|default_if_none:"No Data"}}</p>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./form.css">
+</head>
+<body>
+    <h1>Display of Forms</h1>
+        <form onsubmit="handle_forms(event)" >
+            <input type="text" placeholder="first name">
+            <input type="text" placeholder="last name">
+            <button>Print name</button>
+        </form>
+<h1 id="display"></h1>
+
+<div id="formbox">
+    <h1>Age Caluclator</h1>
+    <form onsubmit="handle(event)">
+        <input type="text" placeholder="first name"><br>
+        <input type="text" placeholder="last name"><br>
+        <input type="date"><br>
+        <button>Get Age</button>
+
+    </form>
+</div>
+ <h1 id="d1"></h1>
+
+ <hr>
+ <h1>Validation</h1>
+ <div id="formbox">
+    <h1>LOGIN PAGE</h1>
+    <form onsubmit="handle1(event)">
+        <input type="email" placeholder="email"><br>
+        <input type="password" placeholder="password"><br>
+        <div id="error"></div>
+        <button>LOGIN</button>
+
+    </form>
+</div>
+
+<hr>
+<h1>Dummy Login page</h1>
+<div id="formbox">
+    <h1>LOGIN PAGE</h1>
+    <form onsubmit="handle2(event)">
+        <input type="email" placeholder="email"><br>
+        <input type="password" placeholder="password"><br>
+        <div id="error1"></div>
+        <button>LOGIN</button>
+
+    </form>
+</div>
+
+<h2>OTP Genrator</h2>
+<button onclick="displayotp()">Generate</button>
+<div id="otp"></div>
+    <script src="./form.js"></script>
+</body>
+</html>
